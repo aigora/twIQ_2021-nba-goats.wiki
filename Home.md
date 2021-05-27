@@ -10,4 +10,5 @@ La primera opción te permite crear un usuario, que sera guardado en un fichero 
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(2).png)
 
 Una vez creado, la segunda opción sirve para iniciar sesión, si el correo o la contraseña son incorrectos, te aparece un mensaje indicando el error al iniciar sesión, y puedes volver a intentar intoducir los datos correctamente escribiendo "R" o salir del programa pulsando "1".
+![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(3).png)
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(14).png)
