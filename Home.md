@@ -12,3 +12,12 @@ La primera opción te permite crear un usuario, que sera guardado en un fichero 
 Una vez creado, la segunda opción sirve para iniciar sesión, si el correo o la contraseña son incorrectos, te aparece un mensaje indicando el error al iniciar sesión, y puedes volver a intentar intoducir los datos correctamente escribiendo "R" o salir del programa pulsando "1".
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(3).png)
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(14).png)
+
+MENU FUNCIONALIDADES:
+
+Una vez iniciado sesión correctamente, se accede al segundo menú, donde puedes navegar libremente entre las tres opciones indicadas o salir del programa. Para seleccionar la opción deseada, tienes que escribir el numero al que tiene delante.
+![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(4).png)
+
+OPCIÓN JUGADORES:
+
+Al seleccionar la primera opción, puedes elegir entre los equipos del oeste, los equipos del este o volver al menú de opciones.
