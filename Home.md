@@ -21,7 +21,7 @@ Si escribes alguna de las opciones que no aparecen, el programa vuelve a poner e
 
 OPCIÓN JUGADORES:
 
-Al seleccionar la primera opción, puedes elegir entre las dos conferencias que hay en la NBA,la del oeste o la del este, cada una con 15 equipos,o volver al menú de opciones. 
+Al seleccionar la primera opción, puedes elegir entre las dos conferencias que hay en la NBA, la del oeste o la del este, cada una con 15 equipos,o volver al menú de opciones. 
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(6).png)
 
 OPCIÓN JUGADORES OESTE:
@@ -35,3 +35,7 @@ Una vez elegido el equipo deseado, aparecerá en pantalla los cinco jugadores pe
 
 Para terminar, una vez que el programa compruebe que el nombre del jugador introducido coincide con el guardado en la base de datos, se mostrará en pantalla sus estadísticas y el programa habrá finalizado.
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(9).png)
+
+OPCIÓN JUGADORES ESTE:
+
+Si en cambio se elige la segunda opción, aparecerán los 15 equipos de la conferencia del este y el proceso de seleccion de las estadísticas del jugador deseado será igual que la primera opción.
