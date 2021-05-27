@@ -1,7 +1,7 @@
 GUIA DE FUNCIONAMIENTO DEL PROGRAMA
 
 
-En el menú principal hay dos opciones para acceder al programa, aunque hace falta tener un usuario creado. Una de las opciones sierve para registrarse y la otra para iniciar sesión una vez creado dicho usuario.
+En el menú principal hay dos opciones para acceder al programa, ya que hace falta tener un usuario creado. Una de las opciones sierve para registrarse y la otra para iniciar sesión una vez creado dicho usuario.
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(1).png)
 
 CREACION Y REGISTRO DE USUARIOS:
