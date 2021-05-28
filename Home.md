@@ -43,3 +43,10 @@ Si en cambio se elige la segunda opción, aparecerán los 15 equipos de la confe
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Captura%20de%20pantalla%20(43).png)
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Captura%20de%20pantalla%20(44).png)
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Captura%20de%20pantalla%20(46).png)
+
+OPCION BRACKET:
+
+La siguiente funcionalidad que tiene el programa es generar unas tablas en las que se intoducen los equipos de cada conferencia y se comprueba según los clasificados, quién es el que ganaría de todos ellos. En esta parte del programa, se repetirá la selección de clasificados en caso de que se escriba un valor que no se encuentre entre los quince equipos mostrados.
+![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(10).png)
+![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(11).png)
+![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(13).png)
