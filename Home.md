@@ -42,4 +42,3 @@ Si en cambio se elige la segunda opción, aparecerán los 15 equipos de la confe
 
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Captura%20de%20pantalla%20(43).png)
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Captura%20de%20pantalla%20(44).png)
-![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Captura%20de%20pantalla%20(45).png)
