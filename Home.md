@@ -1,3 +1,8 @@
+DIAGRAMA DE FLUJO
+
+![](https://raw.githubusercontent.com/aigora/twIQ_2021-nba-goats/master/diagrama.jpg)
+
+
 GUIA DE FUNCIONAMIENTO DEL PROGRAMA
 
 
