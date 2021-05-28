@@ -57,3 +57,8 @@ Por ultimo, la tercera opción te muestra por pantalla los premios all star que 
 Al terminar los premios all star, el programa te da la posibilidad de mostrar las elecciones, acabar el programa o regresar al menu de funcionalidades
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(15).png)
 ![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(16).png)
+
+SALIR DEL PROGRAMA:
+
+Finalmente, la cuarta opción sale del programa habiendo guardado todos los datos que se han modificado previamente.
+![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Imagen%20(17).png)
