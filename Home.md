@@ -39,3 +39,7 @@ Para terminar, una vez que el programa compruebe que el nombre del jugador intro
 OPCIÓN JUGADORES ESTE:
 
 Si en cambio se elige la segunda opción, aparecerán los 15 equipos de la conferencia del este y el proceso de seleccion de las estadísticas del jugador deseado será igual que la primera opción.
+
+![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Captura%20de%20pantalla%20(43).png)
+![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Captura%20de%20pantalla%20(44).png)
+![](https://github.com/aigora/twIQ_2021-nba-goats/blob/master/Imagenes/Captura%20de%20pantalla%20(45).png)
